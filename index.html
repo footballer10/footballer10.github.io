@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pick a game</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Free games to play in your browser. Nothing to download.">
+<meta name="theme-color" content="#ffc928">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231c1526'/><path d='M11 8l14 8-14 8z' fill='%23ffc928'/></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Figtree:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#ffc928;color:#1c1526;font:16px/1.45 Figtree,system-ui,sans-serif;padding:clamp(20px,3.5vw,44px) max(16px,calc((100vw - 1180px)/2)) 40px}
+h1,h2{font-family:"Lilita One",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(38px,6vw,60px)}
+header p{margin:6px 0 clamp(18px,2.5vw,28px);font-size:18px}
+main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
+.card{display:flex;flex-direction:column;background:#fff;color:inherit;text-decoration:none;border-radius:18px;overflow:hidden;box-shadow:0 6px 0 #1c1526;transition:transform .12s,box-shadow .12s}
+.card img{display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:cover}
+.card div{padding:14px 18px 18px}
+.card p{margin:6px 0 0}
+h2{font-size:26px}
+a.card:hover{transform:translateY(-4px);box-shadow:0 10px 0 #1c1526}
+a.card:active{transform:translateY(4px);box-shadow:0 2px 0 #1c1526}
+a.card:focus-visible{outline:4px solid #1c1526;outline-offset:5px}
+.soon b{display:inline-block;margin-top:10px;background:#1c1526;color:#fff;border-radius:8px;padding:3px 10px;font-size:14px}
+@media(max-width:900px){main{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){main{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+</style>
+</head>
+<body>
+<header>
+<h1>Pick a game</h1>
+<p>Free, and they all play right in your browser.</p>
+</header>
+<main>
+<a class="card" href="https://play.fathomgame.workers.dev/"><img src="img/fathom.webp" width="880" height="550" alt="Fathom: an underwater trivia prompt"><div><h2>Fathom</h2><p>Deep-sea trivia. Name something, and the rarer your answer, the deeper you dive.</p></div></a>
+<a class="card" href="https://footballer10.github.io/house-always-wins/"><img src="img/house.webp" width="880" height="550" alt="House Always Wins: a card fight against a pair of dice"><div><h2>House Always Wins</h2><p>A card battler where you bet on your own turns and cheat your way out of a casino.</p></div></a>
+<a class="card" href="https://footballer10.github.io/Game/"><img src="img/neon.webp" width="880" height="550" alt="Neon Onslaught: a ship firing at neon enemies"><div><h2>Neon Onslaught</h2><p>Survive five minutes of swarms, evolve your weapons and take down the boss.</p></div></a>
+<a class="card" href="https://footballer10.github.io/arcade/"><img src="img/arcade.webp" width="880" height="550" alt="Party Arcade: the character and party menu"><div><h2>Party Arcade</h2><p>Ten 3D party games, from mini-golf to rocket soccer. Share a code with friends or play bots.</p></div></a>
+<a class="card" href="https://footballer10.github.io/imposter/"><img src="img/impostor.webp" width="880" height="550" alt="Impostor: the title screen"><div><h2>Impostor</h2><p>Pass one phone around. Everyone knows the secret word except the impostor. 3 or more players.</p></div></a>
+<!-- Golazo has no web address yet. Once it does, change this <div class="card soon"> to <a class="card" href="..."> and remove the <b>. -->
+<div class="card soon"><img src="img/golazo.webp" width="880" height="550" alt="Golazo: the main menu over a soccer match"><div><h2>Golazo</h2><p>Soccer on your laptop keyboard: quick matches, careers, street games and tournaments.</p><b>Coming soon</b></div></div>
+</main>
+</body>
+</html>
